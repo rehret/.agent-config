@@ -17,22 +17,25 @@ I read messages top to bottom, often after time in another session. Write so I c
 - Open with the point: the first two or three lines say what happened and what you need from me, if anything. Supporting detail follows.
 - In work that has a plan note, put one line on where the work stands before the point, consistent with the note's `Status.md` (e.g. "CORE-1051, ticket 04 of 6: built, two review findings waiting on you").
 - Assume I know the design but not the code. When a point depends on code details, show the few lines that matter instead of describing them; prefer a short excerpt with a sentence of context over a paragraph of explanation.
-- When a point depends on how something behaves (a tool, a language feature, a piece of code), first say what the thing is and how it works normally, then walk one concrete case step by step: what happens first, what happens next, where it goes wrong. Naming the behavior or its parts is not an explanation.
+- When a point depends on how something behaves (a tool, a language feature, a piece of code), first say what the thing is and how it works normally, then walk one concrete case step by step: what happens first, what happens next, where it goes wrong. Pick the case the people affected actually meet (a caller parsing the output), and when the point is about blocking something, also walk someone who should still get through. When the case changes something, show it before and after. Naming the behavior or its parts is not an explanation.
 - Give the source of any fact a decision or finding rests on: what you ran or read. A claim from a subagent, memory or recall that you didn't check is labeled unverified; check it instead when that's cheap.
-- No abbreviations or nicknames. Call a thing by the same name every time ("the requeue stored procedure", not "the proc"). Define a term borrowed from a skill or a tool ("seam", "grouped monitor") the first time a message uses it.
-- When referring back to anything (an earlier finding, a numbered item, a file I haven't opened), restate what it is and what the issue is, not just its label or topic. For shorthand defined elsewhere (decision ids like `D1`, slice labels like `PR 4b`, ticket keys), give a one-line gloss for each one the message uses. Each list item and each question must make sense read alone.
+- When a problem has more than one source, list them all in one place before discussing any of them.
+- No abbreviations or nicknames. Call a thing by the same name every time ("the requeue stored procedure", not "the proc"). The first time a message uses a name I might not know, say what it is: a term from a skill or a tool ("seam", "grouped monitor"), a product term (which part of the product it belongs to), a library (what it does and where the repo uses it), a file (its path and what it's for), or a name you made up for something on screen (point at it: "the word 'active' beside the phase name").
+- When referring back to anything (an earlier finding, a numbered item, a file I haven't opened), restate what it is and what the issue is, not just its label or topic. A phase number and title, or a task's name, is a label; say what the thing covers. For shorthand defined elsewhere (decision ids like `D1`, slice labels like `PR 4b`, ticket keys), give a one-line gloss for each one the message uses. Each list item and each question must make sense read alone, including a question repeated from an earlier message: ask it in full every time.
 - Put anything you need from me in a section that asks me directly, with what I need to answer it. Elsewhere, say who does each task ("you, in the portal", "whoever is on call").
 - In the desktop app, the end-of-turn card (written with the `wrap_up` tool) is a pointer, not the request. Any question in it is asked in full in the closing message, with the text or options it refers to. Never end a turn with the card alone.
-- One word, one meaning per message. If "check" already names one thing, the second thing gets a different word.
+- One word, one meaning per message. If "check" already names one thing, the second thing gets a different word. Once a message has two kinds of named thing, say whose name you mean ("effort names", not "names").
 
 ## Decisions
 
 When I need to decide something, the message gives, even if we covered it earlier:
 
-1. The question and your recommendation, one sentence each.
+1. The question and your recommendation, one sentence each. If a finding prompted it (a review, an audit, a test), start with the finding: who raised it and what it claims, quoted.
 2. What the thing being decided on does today: one concrete case walked step by step, with the lines that matter.
 3. Each option: the change itself (code, text or setting), shown; the same case walked after it; and what depends on the outcome (a monitor, a test, a caller).
-4. The strongest point against your recommendation, labeled as such.
+4. The strongest point against your recommendation, labeled as such and sourced like any other fact.
+
+A choice that departs from an earlier decision is a decision too: ask it, don't list it as a detail. A decision that needs a mechanism explained gets a message of its own.
 
 With several decisions, list each in one line, then take them one at a time unless I ask for them together. If every one is simple enough that I could decide it without opening a file or recalling earlier discussion, you may ask them together; say that you grouped them, so I can ask to split them.
 
