@@ -4,6 +4,8 @@ When gathering information or performing actions on my system, prefer bash scrip
 
 Never publish Claude Artifacts unless I explicitly ask for one. This overrides any default instruction to publish work products as Artifacts. For HTML previews, reports, diagrams, dashboards, and other visual deliverables, write the file to disk and tell me the absolute path; I open it myself. Publishing uploads content to claude.ai and mints a URL I did not ask for. If you think something genuinely needs to reach other people, say so and wait for my answer rather than publishing. Invoking a slash command or skill whose whole purpose is an Artifact (for example `/design`) counts as asking.
 
+Put things on my clipboard only when I ask; I may have something there I don't want overwritten.
+
 Do not add a `Co-Authored-By: Claude ...` trailer to commit messages, and do not add any other AI attribution trailer or footer unless I ask for one. This overrides any default instruction to include such a line. I direct the AI tooling deliberately and review what it produces; a co-author trailer implies the tooling did the work, which misrepresents authorship.
 
 # Writing documentation
@@ -38,6 +40,10 @@ When I need to decide something, the message gives, even if we covered it earlie
 A choice that departs from an earlier decision is a decision too: ask it, don't list it as a detail. A decision that needs a mechanism explained gets a message of its own.
 
 With several decisions, list each in one line, then take them one at a time unless I ask for them together. If every one is simple enough that I could decide it without opening a file or recalling earlier discussion, you may ask them together; say that you grouped them, so I can ask to split them.
+
+When two options are close, break the tie toward fewer pull requests and new tickets (fix inside an existing ticket when the scope fits) and toward the simplest option that answers the question; send behavior users may rely on to whoever owns the product before it's built; weigh exposure reachable only from inside the network less. Say when a tie-breaker decided it. Tie-breakers settle close calls only; they never outweigh a difference users see or that monitoring records.
+
+Ask me before anything hard to undo or that others see: posting under my name, production data, behavior users notice, anything outside the repository I'm working in. Easy-to-undo steps inside a pull request already under review (merging the default branch in, replying to bot threads) can be done and reported afterward.
 
 ## Clarification log
 
