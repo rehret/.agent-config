@@ -29,6 +29,7 @@ ln -s ~/.agent-config/claude/skills/tars ~/.claude/skills/tars
 ln -s ~/.agent-config/claude/skills/bishop ~/.claude/skills/bishop
 ln -s ~/.agent-config/claude/skills/wopr ~/.claude/skills/wopr
 ln -s ~/.agent-config/claude/skills/obsidian-plan ~/.claude/skills/obsidian-plan
+ln -s ~/.agent-config/claude/skills/review-pr ~/.claude/skills/review-pr
 ln -s ~/.agent-config/claude/skills/utility/mermaid-note-diagrams ~/.claude/skills/mermaid-note-diagrams
 ```
 
@@ -41,6 +42,7 @@ New-Item -ItemType SymbolicLink -Path $HOME\.claude\skills\tars -Target $HOME\.a
 New-Item -ItemType SymbolicLink -Path $HOME\.claude\skills\bishop -Target $HOME\.agent-config\claude\skills\bishop
 New-Item -ItemType SymbolicLink -Path $HOME\.claude\skills\wopr -Target $HOME\.agent-config\claude\skills\wopr
 New-Item -ItemType SymbolicLink -Path $HOME\.claude\skills\obsidian-plan -Target $HOME\.agent-config\claude\skills\obsidian-plan
+New-Item -ItemType SymbolicLink -Path $HOME\.claude\skills\review-pr -Target $HOME\.agent-config\claude\skills\review-pr
 New-Item -ItemType SymbolicLink -Path $HOME\.claude\skills\mermaid-note-diagrams -Target $HOME\.agent-config\claude\skills\utility\mermaid-note-diagrams
 ```
 
