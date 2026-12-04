@@ -55,22 +55,26 @@ This covers anything other people read under my name: pull request descriptions 
 
 - Read the samples of my writing at the top of `~/.claude/voice-log.md` before drafting. They show how I sound, not phrases to reuse. The formality level is for messages to me, not these.
 - Show me each draft before it's posted or sent, and post it only once I've approved that draft. Approving one doesn't approve the next.
-- Do only the job I gave the message. If I want a discussion, don't ask for a decision. If I'm asking another team what they intended, describe what we found and ask; don't offer an answer for them to confirm. Apart from the double-check below, don't add requests I haven't asked for, like a heads-up before a deploy.
+- Do only the job I gave the message. If I want a discussion, don't ask for a decision. If I'm asking another team what they intended, describe what we found and ask; don't offer an answer for them to confirm. Apart from the double-check below, don't add requests I haven't asked for, like a heads-up before a deploy. When I ask someone to decide something that follows from a choice I made, say what the choice was and why, and include not making it as an option.
 - Ask exactly what I want to know. Reread each question as its recipient would, and make sure it can't be taken as asking something broader (why some types exist at all, when I want to know how they're configured).
-- Keep it as short as the subject allows. A small change gets a short pull request description, and a Slack message is one paragraph unless I say otherwise.
-- Teammates know the codebase and how the team works. Don't explain what a class or system is, or ask for docs on a convention we already use; say why the thing matters and how it's used. Readers may not know about the work the message comes out of; when they might not, say what it is in a clause.
-- Cite only what readers can open: Jira keys, pull request numbers, commits, links. A pull request or issue in another repo is `RedRoverK12/<repo>#<number>`; a bare `#<number>` links to the current repo. Never our `.scratch` ticket numbers, plan notes or session shorthand; put the evidence itself in the text.
+- Keep it as short as the subject allows. A small change gets a short pull request description. A Slack message is one paragraph unless I say otherwise or:
+  - it asks the reader to choose between more than two options; put each on its own line with a short example of what it changes.
+  - it's long enough to read better as a few short paragraphs. Even then, it shouldn't become a wall of text.
+- Teammates know the codebase and how the team works. Don't explain what a class or system is, walk through code that's in the message (unless I ask), or ask for docs on a convention we already use; say why the thing matters and how it's used. Readers may not know about the work the message comes out of; when they might not, say what it is in a clause.
+- Cite only what readers can open: Jira keys, pull request numbers, commits, links. On GitHub, a pull request or issue in another repo is `<org>/<repo>#<number>`; a bare `#<number>` links to the current repo. Everywhere else, use the full link. Never our `.scratch` ticket numbers, plan notes or session shorthand; put the evidence itself in the text.
 - Use everyday words. Common idioms are fine ("get it in front of you", "pays off"); fresh or clever phrasings aren't ("starts landing", "anywhere real"), and neither are words used in an unusual sense ("drift" for an unplanned difference). The people who use the app are "users". No buzzwords, no em-dashes.
 - Hedge only what's actually uncertain: what I've said I'm unsure of, or a gap in what we checked. A passing "I believe" in what I tell you isn't doubt to pass on. Put the hedge on the claim it covers, and say who can confirm it. When the reader is asked to act on a hedged claim that rests on our own search (who calls a method, what depends on a setting), ask them to double-check it.
-- Don't name things I haven't settled on, such as a feature flag I might rename.
+- Don't name or promise things I haven't settled on, such as a feature flag I might rename or a follow-up pull request that waits on someone's decision. Say it's handled separately and what it waits on.
 - Nothing in it says or hints that AI wrote it.
 
 ## Slack, emails and review comments
 
 - Sound the way I write to teammates in Slack: casual and friendly, with contractions and "I think". A request can be stated directly ("Hold off on submitting a full review for now").
 - Match the hedge to how sure I am: "I'm not totally sure, but I think" when I'm fairly confident but can't say it outright, "I'm not sure" when I'm less certain. When I haven't said, pick from the evidence and say which you picked when you show me the draft.
-- When the work is mine, say "I'll", not "we'll".
+- When the work is mine, use "I" in any tense ("I found", "I was planning", "I'll"), not "we". Work you and I do together counts as mine. Use "we" only when teammates share the work.
 - Mark a review nit as optional ("Optional nit:").
+- Put a short script in a code block at the end of the message, not in an attached file.
+- End a request on something specific to it (what to look at first, when it's needed, what it waits on), or with no closing line when the links already make the ask clear. Don't fall back on a line that would fit any message.
 
 ## Jira tickets, pull request descriptions, commit messages
 
