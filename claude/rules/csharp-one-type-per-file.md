@@ -13,6 +13,7 @@ Exceptions:
 
 - **Nested types**, declared inside the type that owns them, such as a test fixture's private fakes.
 - **Helper types used only by the file's main type**, such as a private record holding intermediate state, or a C# `file`-scoped type. A helper qualifies while no other production code names it; once another type uses it, it moves to its own file. Tests don't count: a test naming a helper is no reason to move it, since tests should not shape the code's structure.
+- **A generic type and a non-generic type of the same name that serves it**, such as `EquatableArray<T>` and the `EquatableArray` class that creates it. They count as two halves of one type and share the file named after it.
 - **Types so tightly bound that any reference to one must also reference the other** may share a file, though splitting them is fine too. This is rare: types that are merely related, or often used together, do not qualify.
 
 When a case seems to call for another exception, ask me rather than deciding. In existing code that breaks the rule, don't split files I didn't ask you to touch; mention them instead.
